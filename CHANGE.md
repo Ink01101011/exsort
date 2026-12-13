@@ -2,6 +2,28 @@
 
 Versioned release notes.
 
+## 1.3.1 - 2026-12-13
+
+Maintenance release. The library code under `src/` is unchanged from 1.3.0.
+
+### Changed
+
+- `README.md` — rewritten to one page: what the library does, a code sample with real output, quick start, a "Pick a sort" map and table, a Without / With table, the complexity table and a docs table. The first heading is now `# exsorted` (#74).
+- `docs/api.md` — examples, import paths and the API reference, moved from the README with their text unchanged (#74).
+- `docs/algorithms.md` — complexity tables, when to use which algorithm, algorithm notes and tips, moved from the README with their text unchanged (#74).
+- `SKILL.md` — step 6 points at the new README and `docs/` locations (#74).
+- `.github/workflows/ci.yml`, `.github/workflows/cve.yml` — `actions/checkout` 4.4.0 → 7.0.1 (#69), `actions/setup-node` 4.4.0 → 7.2.0 (#70, #72), `pnpm/action-setup` 5.0.0 → 6.1.1 (#68, #71).
+
+### Added
+
+- `assets/logo.svg`, `assets/logo-wordmark.svg` — project logo, shown at the top of the README (#74).
+- `docs/img/which-sort.json`, `docs/img/which-sort.svg`, `docs/img/which-sort.png` — the "Which sort should I use?" map and its spec (#74).
+
+### Fixed
+
+- `scripts/integration.cjs` — the `sleepSort` assertions use `msPerUnit: 20`, so close timers no longer swap on a slow CI runner (#73).
+- Security workflow (#73): added a pnpm override for `cross-spawn` (`^7.1.1`, dev-only, via jest). `pnpm audit --audit-level high` is clean again (remaining: 1 moderate, dev-only).
+
 ## 1.3.0 - 2026-11-03
 
 ### Added
