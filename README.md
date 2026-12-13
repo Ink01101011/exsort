@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo-wordmark.svg" alt="exsorted logo" width="420" />
+</p>
+
 # exsorted — TypeScript Sorting Library with 20 Algorithms (+4 Meme Sorts)
 
 [![npm version](https://img.shields.io/npm/v/exsorted.svg)](https://www.npmjs.com/package/exsorted)
