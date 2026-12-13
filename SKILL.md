@@ -140,20 +140,29 @@ sorted index exports
 
 See `__tests__/circleSort.test.ts` for a complete reference implementation.
 
-### 6. Update README.md
+### 6. Update README.md and docs/
 
-Touch every section that covers algorithm metadata:
+Touch every place that covers algorithm metadata.
 
-- **Features** — increment the algorithm count
-- **Title** — increment the algorithm count in the heading
-- **Algorithm table** — add a row with time complexity, space, stable, in-place
-- **When to use** — add a bullet if the algorithm has a distinct use-case
-- **Quick Start** — add to the relevant import example
-- **Import Paths** — add to the group subpath list and the per-algorithm list
+In `README.md`:
+
+- **Intro paragraph** and **What you get** — increment the algorithm count
+- **Algorithms** — add a row with time complexity, space, stable, in-place
+- **Pick a sort** — add the algorithm to a row if it has a distinct use-case; if the picture changes, edit `docs/img/which-sort.json` and rebuild the SVG and PNG
+- **Quick start** (Keep the original array) — update if the mutation contract differs from existing entries
+
+In `docs/algorithms.md`:
+
+- **Complexity** — add the same table row
+- **When to use which algorithm** — add a bullet if the algorithm has a distinct use-case
+- **Algorithm notes** — add a one-line behaviour note
+
+In `docs/api.md`:
+
+- **Import paths** — add to the group subpath list and the per-algorithm list
 - **Available subpaths** — append `<name>` to the `exsorted/<name>` line
-- **API Reference** — add the function signature under the correct group heading
-- **Algorithm Notes** — add a one-line behaviour note
-- **Mutation Behavior** — update if the mutation contract differs from existing entries
+- **API reference** — add the function signature under the correct group heading
+- **Mutation behavior** — update if the mutation contract differs from existing entries
 
 ### 7. Update CHANGE.md
 

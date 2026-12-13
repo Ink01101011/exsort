@@ -1,0 +1,129 @@
+{
+  "title": "Which sort should I use?",
+  "subtitle": "Start from what your data needs, then import that algorithm",
+  "width": 1200,
+  "panels": [
+    {
+      "id": "general",
+      "x": 20,
+      "y": 170,
+      "w": 360,
+      "h": 180,
+      "theme": "blue",
+      "icon": "sparkle",
+      "title": "General purpose",
+      "subtitle": "a safe default for most inputs",
+      "style": "columns",
+      "items": [
+        { "label": "Tim\nSort", "icon": "chart" },
+        { "label": "Intro\nSort", "icon": "chart" }
+      ]
+    },
+    {
+      "id": "stable",
+      "x": 420,
+      "y": 170,
+      "w": 360,
+      "h": 180,
+      "theme": "green",
+      "icon": "lock",
+      "title": "Stable order",
+      "subtitle": "equal items keep their order",
+      "style": "columns",
+      "items": [
+        { "label": "Merge\nSort", "icon": "layers" },
+        { "label": "Tim\nSort", "icon": "layers" },
+        { "label": "Block\nSort", "icon": "layers" }
+      ]
+    },
+    {
+      "id": "inplace",
+      "x": 820,
+      "y": 170,
+      "w": 360,
+      "h": 180,
+      "theme": "purple",
+      "icon": "box",
+      "title": "In place",
+      "subtitle": "no second array",
+      "style": "columns",
+      "items": [
+        { "label": "Quick\nSort", "icon": "refresh" },
+        { "label": "Heap\nSort", "icon": "refresh" },
+        { "label": "Intro\nSort", "icon": "refresh" }
+      ]
+    },
+    {
+      "id": "data",
+      "x": 420,
+      "y": 420,
+      "w": 360,
+      "h": 86,
+      "theme": "slate",
+      "style": "solid",
+      "title": "Your array",
+      "subtitle": "What does it need?",
+      "icon": "queue"
+    },
+    {
+      "id": "integer",
+      "x": 20,
+      "y": 576,
+      "w": 360,
+      "h": 180,
+      "theme": "orange",
+      "icon": "tag",
+      "title": "Integer keys",
+      "subtitle": "no comparisons needed",
+      "style": "columns",
+      "items": [
+        { "label": "Counting\nSort", "icon": "database" },
+        { "label": "Radix\nSort", "icon": "database" },
+        { "label": "Bucket\nSort", "icon": "database" },
+        { "label": "Pigeon-\nhole Sort", "icon": "database" }
+      ]
+    },
+    {
+      "id": "nearly",
+      "x": 420,
+      "y": 576,
+      "w": 360,
+      "h": 180,
+      "theme": "teal",
+      "icon": "check",
+      "title": "Nearly sorted",
+      "subtitle": "little left to move",
+      "style": "columns",
+      "items": [
+        { "label": "Insertion\nSort", "icon": "stream" },
+        { "label": "Tim\nSort", "icon": "stream" }
+      ]
+    },
+    {
+      "id": "fun",
+      "x": 820,
+      "y": 576,
+      "w": 360,
+      "h": 180,
+      "theme": "pink",
+      "icon": "bell",
+      "title": "Just for fun",
+      "subtitle": "meme sorts, never in production",
+      "style": "columns",
+      "items": [
+        { "label": "Bogo\nSort", "icon": "clock" },
+        { "label": "Stalin\nSort", "icon": "clock" },
+        { "label": "Sleep\nSort", "icon": "clock" },
+        { "label": "Stooge\nSort", "icon": "clock" }
+      ]
+    }
+  ],
+  "edges": [
+    { "from": "data", "to": "general", "fromSide": "left", "toSide": "bottom", "fromOffset": 0.3 },
+    { "from": "data", "to": "stable", "fromSide": "top", "toSide": "bottom" },
+    { "from": "data", "to": "inplace", "fromSide": "right", "toSide": "bottom", "fromOffset": 0.3 },
+    { "from": "data", "to": "integer", "fromSide": "left", "toSide": "top", "fromOffset": 0.7 },
+    { "from": "data", "to": "nearly", "fromSide": "bottom", "toSide": "top" },
+    { "from": "data", "to": "fun", "fromSide": "right", "toSide": "top", "fromOffset": 0.7 }
+  ]
+}
