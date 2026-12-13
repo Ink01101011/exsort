@@ -118,7 +118,7 @@ async function run() {
   assert.deepEqual(Object.keys(types), []);
   assert.equal(meme.__exsortedMemeEntry, true);
   assertFunctionExports(meme, MEME_EXPORTS);
-  assert.deepEqual(await sleep.sleepSort([3, 1, 2]), [1, 2, 3]);
+  assert.deepEqual(await sleep.sleepSort([3, 1, 2], undefined, { msPerUnit: 20 }), [1, 2, 3]);
 
   assert.deepEqual(nonCompare.countingSort([3, 1, 2]), [1, 2, 3]);
   assert.deepEqual(nonCompare.radixSort([3, -1, 2, -1]), [-1, -1, 2, 3]);
@@ -233,7 +233,7 @@ async function run() {
   assert.deepEqual(Object.keys(typesEsm), []);
   assert.equal(memeEsm.__exsortedMemeEntry, true);
   assertFunctionExports(memeEsm, MEME_EXPORTS);
-  assert.deepEqual(await sleepEsm.sleepSort([3, 1, 2]), [1, 2, 3]);
+  assert.deepEqual(await sleepEsm.sleepSort([3, 1, 2], undefined, { msPerUnit: 20 }), [1, 2, 3]);
 
   assertSubpathCases({
     'exsorted/bubble': bubbleEsm,
